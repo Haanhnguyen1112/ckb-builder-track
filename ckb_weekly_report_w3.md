@@ -99,3 +99,9 @@
 - CCC Playground examples
 - Build a Simple Lock on testnet
 - Remaining CKB Academy community courses (L1 Developer Course theory, Dapps Workshop, Cryptape articles)
+
+### Resources
+
+- Tutorial source code: [docs.nervos.org/examples/dApp](https://github.com/nervosnetwork/docs.nervos.org/tree/develop/examples/dApp) (`xudt`, `create-dob`, `simple-lock`)
+- Hash-lock contract I built and deployed: [`contracts/hash-lock/src/index.ts`](https://github.com/nervosnetwork/docs.nervos.org/blob/develop/examples/dApp/simple-lock/contracts/hash-lock/src/index.ts)
+- [CKB Testnet Explorer](https://testnet.explorer.nervos.org) and [Testnet Faucet](https://faucet.nervos.org)
